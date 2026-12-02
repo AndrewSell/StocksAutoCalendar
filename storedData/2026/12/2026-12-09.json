@@ -7,7 +7,7 @@
       "time": "time-after-hours",
       "symbol": "AVGO",
       "name": "Broadcom Inc.",
-      "marketCap": "$1,490,995,510,000",
+      "marketCap": "$1,631,913,120,000",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "$3.45",
       "noOfEsts": "10"
@@ -18,7 +18,7 @@
       "time": "time-after-hours",
       "symbol": "ADBE",
       "name": "Adobe Inc.",
-      "marketCap": "$91,380,269,000",
+      "marketCap": "$86,846,087,000",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "$5.11",
       "noOfEsts": "12"
@@ -29,7 +29,7 @@
       "time": "time-pre-market",
       "symbol": "CHWY",
       "name": "Chewy, Inc.",
-      "marketCap": "$8,187,257,900",
+      "marketCap": "$7,805,427,200",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "$0.20",
       "noOfEsts": "8"
@@ -40,7 +40,7 @@
       "time": "time-pre-market",
       "symbol": "CPB",
       "name": "The Campbell's Company",
-      "marketCap": "$7,208,332,300",
+      "marketCap": "$6,975,709,700",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "$0.44",
       "noOfEsts": "8"
@@ -51,7 +51,7 @@
       "time": "time-after-hours",
       "symbol": "MTN",
       "name": "Vail Resorts, Inc.",
-      "marketCap": "$5,110,110,200",
+      "marketCap": "$4,829,013,000",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "($5.42)",
       "noOfEsts": "5"
@@ -62,7 +62,7 @@
       "time": "time-not-supplied",
       "symbol": "UEC",
       "name": "Uranium Energy Corp.",
-      "marketCap": "$2,963,596,290",
+      "marketCap": "$3,166,786,050",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "($0.09)",
       "noOfEsts": "2"
@@ -73,7 +73,7 @@
       "time": "time-pre-market",
       "symbol": "PLAB",
       "name": "Photronics, Inc.",
-      "marketCap": "$1,578,174,210",
+      "marketCap": "$1,652,510,590",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "$0.47",
       "noOfEsts": "1"
@@ -84,7 +84,7 @@
       "time": "time-not-supplied",
       "symbol": "VRSA",
       "name": "Versa Bancorp",
-      "marketCap": "$1,417,924,480",
+      "marketCap": "$1,368,100,990",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "$0.35",
       "noOfEsts": "2"
@@ -95,7 +95,7 @@
       "time": "time-after-hours",
       "symbol": "DAKT",
       "name": "Daktronics, Inc.",
-      "marketCap": "$899,813,500",
+      "marketCap": "$910,874,820",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "$0.31",
       "noOfEsts": "2"
@@ -106,7 +106,7 @@
       "time": "time-pre-market",
       "symbol": "CGNT",
       "name": "Cognyte Software Ltd.",
-      "marketCap": "$605,244,100",
+      "marketCap": "$601,549,120",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "$0.05",
       "noOfEsts": "1"
@@ -117,7 +117,7 @@
       "time": "time-after-hours",
       "symbol": "OXM",
       "name": "Oxford Industries, Inc.",
-      "marketCap": "$400,519,040",
+      "marketCap": "$382,095,776",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "($1.30)",
       "noOfEsts": "1"
@@ -128,7 +128,7 @@
       "time": "time-pre-market",
       "symbol": "JILL",
       "name": "J. Jill, Inc.",
-      "marketCap": "$295,327,360",
+      "marketCap": "$304,691,040",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "$0.59",
       "noOfEsts": "1"
@@ -139,21 +139,10 @@
       "time": "time-after-hours",
       "symbol": "JACK",
       "name": "Jack In The Box Inc.",
-      "marketCap": "$278,292,064",
+      "marketCap": "$284,045,888",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "$0.44",
       "noOfEsts": "6"
-    },
-    {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.77",
-      "time": "time-pre-market",
-      "symbol": "PPIH",
-      "name": "Perma-Pipe International Holdings, Inc.",
-      "marketCap": "$216,270,768",
-      "fiscalQuarterEnding": "Oct/2026",
-      "epsForecast": "",
-      "noOfEsts": "12"
     },
     {
       "lastYearRptDt": "12/10/2025",
@@ -161,10 +150,21 @@
       "time": "time-not-supplied",
       "symbol": "ASYS",
       "name": "Amtech Systems, Inc.",
-      "marketCap": "$202,743,808",
+      "marketCap": "$228,655,792",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "$0.12",
       "noOfEsts": "1"
+    },
+    {
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "$0.77",
+      "time": "time-pre-market",
+      "symbol": "PPIH",
+      "name": "Perma-Pipe International Holdings, Inc.",
+      "marketCap": "$228,645,488",
+      "fiscalQuarterEnding": "Oct/2026",
+      "epsForecast": "",
+      "noOfEsts": "12"
     },
     {
       "lastYearRptDt": "12/10/2025",
@@ -172,7 +172,7 @@
       "time": "time-not-supplied",
       "symbol": "ELVA",
       "name": "Electrovaya Inc.",
-      "marketCap": "$188,126,448",
+      "marketCap": "$204,913,520",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "$0",
       "noOfEsts": "4"
@@ -183,7 +183,7 @@
       "time": "time-not-supplied",
       "symbol": "USAU",
       "name": "U.S. Gold Corp.",
-      "marketCap": "$133,386,312",
+      "marketCap": "$135,535,040",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "($0.42)",
       "noOfEsts": "1"
@@ -194,7 +194,7 @@
       "time": "time-after-hours",
       "symbol": "KEQU",
       "name": "Kewaunee Scientific Corporation",
-      "marketCap": "$97,457,376",
+      "marketCap": "$96,733,544",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "",
       "noOfEsts": "5"
@@ -205,7 +205,7 @@
       "time": "time-not-supplied",
       "symbol": "NTRB",
       "name": "Nutriband Inc.",
-      "marketCap": "$59,076,620",
+      "marketCap": "$55,916,144",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "",
       "noOfEsts": "5"
@@ -216,7 +216,7 @@
       "time": "time-after-hours",
       "symbol": "SPWH",
       "name": "Sportsman's Warehouse Holdings, Inc.",
-      "marketCap": "$51,275,320",
+      "marketCap": "$53,036,684",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "$0.12",
       "noOfEsts": "2"
@@ -227,7 +227,7 @@
       "time": "time-not-supplied",
       "symbol": "CULP",
       "name": "Culp, Inc.",
-      "marketCap": "$41,389,804",
+      "marketCap": "$41,899,216",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "($0.02)",
       "noOfEsts": "1"
@@ -235,10 +235,10 @@
     {
       "lastYearRptDt": "12/10/2025",
       "lastYearEPS": "($0.06)",
-      "time": "time-not-supplied",
+      "time": "time-after-hours",
       "symbol": "DLHC",
       "name": "DLH Holdings Corp.",
-      "marketCap": "$37,826,820",
+      "marketCap": "$36,232,588",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "($0.28)",
       "noOfEsts": "1"
@@ -249,7 +249,7 @@
       "time": "time-not-supplied",
       "symbol": "SKIL",
       "name": "Skillsoft Corp.",
-      "marketCap": "$17,381,848",
+      "marketCap": "$16,380,799",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "$1.11",
       "noOfEsts": "1"

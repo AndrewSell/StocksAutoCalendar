@@ -2,25 +2,36 @@
   "date": "2026-12-04",
   "data": [
     {
-      "lastYearRptDt": "11/07/2025",
-      "lastYearEPS": "$0.59",
-      "time": "time-not-supplied",
-      "symbol": "KT",
-      "name": "KT Corporation",
-      "marketCap": "$8,091,150,300",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "",
-      "noOfEsts": "N/A"
-    },
-    {
       "lastYearRptDt": "12/04/2025",
       "lastYearEPS": "$0.45",
       "time": "time-pre-market",
       "symbol": "KNOP",
       "name": "KNOT Offshore Partners LP",
-      "marketCap": "$303,279,680",
+      "marketCap": "$324,149,088",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "$0.06",
+      "noOfEsts": "1"
+    },
+    {
+      "lastYearRptDt": "11/14/2025",
+      "lastYearEPS": "($0.07)",
+      "time": "time-not-supplied",
+      "symbol": "AREC",
+      "name": "American Resources Corporation",
+      "marketCap": "$145,520,592",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "($0.08)",
+      "noOfEsts": "2"
+    },
+    {
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "($0.24)",
+      "time": "time-not-supplied",
+      "symbol": "SIDU",
+      "name": "Sidus Space, Inc.",
+      "marketCap": "$120,458,136",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
       "noOfEsts": "1"
     },
     {
@@ -29,32 +40,10 @@
       "time": "time-not-supplied",
       "symbol": "TORO",
       "name": "Toro Corp.",
-      "marketCap": "$114,391,384",
+      "marketCap": "$116,464,944",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "1"
-    },
-    {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($0.24)",
-      "time": "time-not-supplied",
-      "symbol": "SIDU",
-      "name": "Sidus Space, Inc.",
-      "marketCap": "$108,311,096",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "",
-      "noOfEsts": "N/A"
-    },
-    {
-      "lastYearRptDt": "11/14/2025",
-      "lastYearEPS": "($0.07)",
-      "time": "time-not-supplied",
-      "symbol": "AREC",
-      "name": "American Resources Corporation",
-      "marketCap": "$100,387,808",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "($0.08)",
-      "noOfEsts": "2"
     },
     {
       "lastYearRptDt": "N/A",
@@ -62,18 +51,7 @@
       "time": "time-pre-market",
       "symbol": "JFIN",
       "name": "Jiayin Group Inc.",
-      "marketCap": "$64,365,344",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "",
-      "noOfEsts": "N/A"
-    },
-    {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($0.08)",
-      "time": "time-not-supplied",
-      "symbol": "NORD",
-      "name": "Nordicus Partners Corporation",
-      "marketCap": "$63,432,828",
+      "marketCap": "$64,888,636",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "1"
@@ -84,10 +62,10 @@
       "time": "time-not-supplied",
       "symbol": "PVL",
       "name": "Permianville Royalty Trust",
-      "marketCap": "$61,710,000",
+      "marketCap": "$62,370,000",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "N/A"
+      "noOfEsts": "1"
     },
     {
       "lastYearRptDt": "N/A",
@@ -95,10 +73,21 @@
       "time": "time-pre-market",
       "symbol": "CMCM",
       "name": "Cheetah Mobile Inc.",
-      "marketCap": "$53,310,684",
+      "marketCap": "$58,610,576",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "N/A"
+      "noOfEsts": "1"
+    },
+    {
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "($0.08)",
+      "time": "time-not-supplied",
+      "symbol": "NORD",
+      "name": "Nordicus Partners Corporation",
+      "marketCap": "$50,099,816",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
+      "noOfEsts": "1"
     },
     {
       "lastYearRptDt": "N/A",
@@ -106,10 +95,10 @@
       "time": "time-not-supplied",
       "symbol": "TOUR",
       "name": "Tuniu Corporation",
-      "marketCap": "$40,739,088",
+      "marketCap": "$40,847,728",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "N/A"
+      "noOfEsts": "1"
     },
     {
       "lastYearRptDt": "N/A",
@@ -117,7 +106,7 @@
       "time": "time-not-supplied",
       "symbol": "AAME",
       "name": "Atlantic American Corporation",
-      "marketCap": "$26,108,528",
+      "marketCap": "$25,496,610",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "1"
@@ -128,7 +117,7 @@
       "time": "time-not-supplied",
       "symbol": "CELU",
       "name": "Celularity Inc.",
-      "marketCap": "$20,054,520",
+      "marketCap": "$21,420,692",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "1"
@@ -139,7 +128,7 @@
       "time": "time-not-supplied",
       "symbol": "SCLX",
       "name": "Scilex Holding Company",
-      "marketCap": "$7,720,137",
+      "marketCap": "$13,758,660",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "1"
@@ -150,7 +139,7 @@
       "time": "time-not-supplied",
       "symbol": "ENLV",
       "name": "Enlivex Ltd.",
-      "marketCap": "$2,524,248",
+      "marketCap": "$2,658,110",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "($4.48)",
       "noOfEsts": "1"
