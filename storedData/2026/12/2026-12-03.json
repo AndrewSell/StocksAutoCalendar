@@ -2,8 +2,8 @@
   "date": "2026-12-03",
   "data": [
     {
-      "lastYearRptDt": "12/03/2025",
-      "lastYearEPS": "$2.76",
+      "eps": "$2.76",
+      "surprise": "N/A",
       "time": "time-pre-market",
       "symbol": "RY",
       "name": "Royal Bank Of Canada",
@@ -13,8 +13,8 @@
       "noOfEsts": "4"
     },
     {
-      "lastYearRptDt": "12/04/2025",
-      "lastYearEPS": "$1.57",
+      "eps": "$1.57",
+      "surprise": "N/A",
       "time": "time-pre-market",
       "symbol": "TD",
       "name": "Toronto Dominion Bank (The)",
@@ -24,8 +24,8 @@
       "noOfEsts": "3"
     },
     {
-      "lastYearRptDt": "12/04/2025",
-      "lastYearEPS": "$1.57",
+      "eps": "$1.57",
+      "surprise": "N/A",
       "time": "time-pre-market",
       "symbol": "CM",
       "name": "Canadian Imperial Bank of Commerce",
@@ -35,8 +35,8 @@
       "noOfEsts": "3"
     },
     {
-      "lastYearRptDt": "11/20/2025",
-      "lastYearEPS": "$1.42",
+      "eps": "$1.42",
+      "surprise": "N/A",
       "time": "time-after-hours",
       "symbol": "VEEV",
       "name": "Veeva Systems Inc.",
@@ -46,8 +46,8 @@
       "noOfEsts": "7"
     },
     {
-      "lastYearRptDt": "12/04/2025",
-      "lastYearEPS": "$1.05",
+      "eps": "$1.05",
+      "surprise": "N/A",
       "time": "time-pre-market",
       "symbol": "KR",
       "name": "Kroger Company (The)",
@@ -57,8 +57,8 @@
       "noOfEsts": "9"
     },
     {
-      "lastYearRptDt": "12/04/2025",
-      "lastYearEPS": "$1.28",
+      "eps": "$1.28",
+      "surprise": "N/A",
       "time": "time-pre-market",
       "symbol": "DG",
       "name": "Dollar General Corporation",
@@ -68,8 +68,8 @@
       "noOfEsts": "13"
     },
     {
-      "lastYearRptDt": "12/04/2025",
-      "lastYearEPS": "$5.14",
+      "eps": "$5.14",
+      "surprise": "N/A",
       "time": "time-after-hours",
       "symbol": "ULTA",
       "name": "Ulta Beauty, Inc.",
@@ -79,8 +79,8 @@
       "noOfEsts": "12"
     },
     {
-      "lastYearRptDt": "12/04/2025",
-      "lastYearEPS": "$0.01",
+      "eps": "$0.01",
+      "surprise": "N/A",
       "time": "time-after-hours",
       "symbol": "IOT",
       "name": "Samsara Inc.",
@@ -90,8 +90,8 @@
       "noOfEsts": "5"
     },
     {
-      "lastYearRptDt": "12/04/2025",
-      "lastYearEPS": "$0.42",
+      "eps": "$0.42",
+      "surprise": "N/A",
       "time": "time-after-hours",
       "symbol": "DOCU",
       "name": "DocuSign, Inc.",
@@ -101,8 +101,8 @@
       "noOfEsts": "7"
     },
     {
-      "lastYearRptDt": "12/04/2025",
-      "lastYearEPS": "$0.47",
+      "eps": "$0.47",
+      "surprise": "N/A",
       "time": "time-pre-market",
       "symbol": "BF.B",
       "name": "Brown Forman Corporation",
@@ -112,8 +112,8 @@
       "noOfEsts": "4"
     },
     {
-      "lastYearRptDt": "12/03/2025",
-      "lastYearEPS": "$0.38",
+      "eps": "$0.38",
+      "surprise": "N/A",
       "time": "time-after-hours",
       "symbol": "GWRE",
       "name": "Guidewire Software, Inc.",
@@ -123,8 +123,8 @@
       "noOfEsts": "7"
     },
     {
-      "lastYearRptDt": "12/04/2025",
-      "lastYearEPS": "$0.32",
+      "eps": "$0.32",
+      "surprise": "N/A",
       "time": "time-pre-market",
       "symbol": "HRL",
       "name": "Hormel Foods Corporation",
@@ -134,8 +134,8 @@
       "noOfEsts": "5"
     },
     {
-      "lastYearRptDt": "12/04/2025",
-      "lastYearEPS": "$1.15",
+      "eps": "$1.15",
+      "surprise": "N/A",
       "time": "time-after-hours",
       "symbol": "COO",
       "name": "The Cooper Companies, Inc. ",
@@ -145,8 +145,8 @@
       "noOfEsts": "7"
     },
     {
-      "lastYearRptDt": "12/04/2025",
-      "lastYearEPS": "($0.13)",
+      "eps": "($0.13)",
+      "surprise": "N/A",
       "time": "time-after-hours",
       "symbol": "S",
       "name": "SentinelOne, Inc.",
@@ -156,8 +156,8 @@
       "noOfEsts": "10"
     },
     {
-      "lastYearRptDt": "12/05/2025",
-      "lastYearEPS": "($0.27)",
+      "eps": "($0.27)",
+      "surprise": "N/A",
       "time": "time-pre-market",
       "symbol": "VSXY",
       "name": "Victorias Secret & Co.",
@@ -167,8 +167,8 @@
       "noOfEsts": "4"
     },
     {
-      "lastYearRptDt": "12/04/2025",
-      "lastYearEPS": "($0.31)",
+      "eps": "($0.31)",
+      "surprise": "N/A",
       "time": "time-after-hours",
       "symbol": "TTAN",
       "name": "ServiceTitan, Inc.",
@@ -178,8 +178,8 @@
       "noOfEsts": "6"
     },
     {
-      "lastYearRptDt": "12/04/2025",
-      "lastYearEPS": "$2.58",
+      "eps": "$2.58",
+      "surprise": "N/A",
       "time": "time-pre-market",
       "symbol": "SAIC",
       "name": "Science Applications International Corporation",
@@ -189,8 +189,8 @@
       "noOfEsts": "5"
     },
     {
-      "lastYearRptDt": "12/03/2025",
-      "lastYearEPS": "$0.03",
+      "eps": "$0.03",
+      "surprise": "N/A",
       "time": "time-after-hours",
       "symbol": "PATH",
       "name": "UiPath, Inc.",
@@ -200,8 +200,8 @@
       "noOfEsts": "4"
     },
     {
-      "lastYearRptDt": "12/04/2025",
-      "lastYearEPS": "$2.17",
+      "eps": "$2.17",
+      "surprise": "N/A",
       "time": "time-after-hours",
       "symbol": "AGX",
       "name": "Argan, Inc.",
@@ -211,8 +211,8 @@
       "noOfEsts": "3"
     },
     {
-      "lastYearRptDt": "12/04/2025",
-      "lastYearEPS": "$1.15",
+      "eps": "$1.15",
+      "surprise": "N/A",
       "time": "time-pre-market",
       "symbol": "DOO",
       "name": "BRP Inc.",
@@ -222,8 +222,8 @@
       "noOfEsts": "4"
     },
     {
-      "lastYearRptDt": "12/03/2025",
-      "lastYearEPS": "$2.83",
+      "eps": "$2.83",
+      "surprise": "N/A",
       "time": "time-pre-market",
       "symbol": "PVH",
       "name": "PVH Corp.",
@@ -233,8 +233,8 @@
       "noOfEsts": "3"
     },
     {
-      "lastYearRptDt": "12/04/2025",
-      "lastYearEPS": "$0.88",
+      "eps": "$0.88",
+      "surprise": "N/A",
       "time": "time-after-hours",
       "symbol": "IDT",
       "name": "IDT Corporation",
@@ -244,8 +244,8 @@
       "noOfEsts": "1"
     },
     {
-      "lastYearRptDt": "1/12/2026",
-      "lastYearEPS": "$0.21",
+      "eps": "$0.21",
+      "surprise": "N/A",
       "time": "time-after-hours",
       "symbol": "WLTH",
       "name": "Wealthfront Corporation",
@@ -255,8 +255,8 @@
       "noOfEsts": "1"
     },
     {
-      "lastYearRptDt": "10/30/2025",
-      "lastYearEPS": "$0.49",
+      "eps": "$0.49",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "HUBG",
       "name": "Hub Group, Inc.",
@@ -266,8 +266,8 @@
       "noOfEsts": "3"
     },
     {
-      "lastYearRptDt": "11/25/2025",
-      "lastYearEPS": "$0.15",
+      "eps": "$0.15",
+      "surprise": "N/A",
       "time": "time-after-hours",
       "symbol": "PD",
       "name": "PagerDuty, Inc.",
@@ -277,8 +277,8 @@
       "noOfEsts": "2"
     },
     {
-      "lastYearRptDt": "12/04/2025",
-      "lastYearEPS": "$0.04",
+      "eps": "$0.04",
+      "surprise": "N/A",
       "time": "time-after-hours",
       "symbol": "SWBI",
       "name": "Smith & Wesson Brands, Inc.",
@@ -288,8 +288,8 @@
       "noOfEsts": "N/A"
     },
     {
-      "lastYearRptDt": "11/06/2025",
-      "lastYearEPS": "($0.28)",
+      "eps": "($0.28)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "QUIT",
       "name": "Achieve Life Sciences, Inc. ",
@@ -299,8 +299,8 @@
       "noOfEsts": "5"
     },
     {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$5.96",
+      "eps": "$5.96",
+      "surprise": "N/A",
       "time": "time-pre-market",
       "symbol": "HOV",
       "name": "Hovnanian Enterprises Inc",
@@ -310,8 +310,8 @@
       "noOfEsts": "3"
     },
     {
-      "lastYearRptDt": "11/13/2025",
-      "lastYearEPS": "($0.58)",
+      "eps": "($0.58)",
+      "surprise": "N/A",
       "time": "time-pre-market",
       "symbol": "CSIQ",
       "name": "Canadian Solar Inc.",
@@ -321,8 +321,8 @@
       "noOfEsts": "3"
     },
     {
-      "lastYearRptDt": "12/09/2025",
-      "lastYearEPS": "$0.67",
+      "eps": "$0.67",
+      "surprise": "N/A",
       "time": "time-pre-market",
       "symbol": "CAL",
       "name": "Caleres, Inc.",
@@ -332,8 +332,8 @@
       "noOfEsts": "2"
     },
     {
-      "lastYearRptDt": "12/04/2025",
-      "lastYearEPS": "$0.62",
+      "eps": "$0.62",
+      "surprise": "N/A",
       "time": "time-pre-market",
       "symbol": "BBW",
       "name": "Build-A-Bear Workshop, Inc.",
@@ -343,8 +343,8 @@
       "noOfEsts": "3"
     },
     {
-      "lastYearRptDt": "12/04/2025",
-      "lastYearEPS": "$0.79",
+      "eps": "$0.79",
+      "surprise": "N/A",
       "time": "time-pre-market",
       "symbol": "GCO",
       "name": "Genesco Inc.",
@@ -354,8 +354,8 @@
       "noOfEsts": "1"
     },
     {
-      "lastYearRptDt": "12/09/2025",
-      "lastYearEPS": "$0.21",
+      "eps": "$0.21",
+      "surprise": "N/A",
       "time": "time-pre-market",
       "symbol": "LE",
       "name": "Lands' End, Inc.",
@@ -365,8 +365,8 @@
       "noOfEsts": "3"
     },
     {
-      "lastYearRptDt": "12/04/2025",
-      "lastYearEPS": "($1.98)",
+      "eps": "($1.98)",
+      "surprise": "N/A",
       "time": "time-after-hours",
       "symbol": "CHPT",
       "name": "ChargePoint Holdings, Inc.",
@@ -376,8 +376,8 @@
       "noOfEsts": "2"
     },
     {
-      "lastYearRptDt": "12/03/2025",
-      "lastYearEPS": "($0.06)",
+      "eps": "($0.06)",
+      "surprise": "N/A",
       "time": "time-after-hours",
       "symbol": "CURV",
       "name": "Torrid Holdings Inc.",
@@ -387,8 +387,8 @@
       "noOfEsts": "4"
     },
     {
-      "lastYearRptDt": "12/04/2025",
-      "lastYearEPS": "$0.46",
+      "eps": "$0.46",
+      "surprise": "N/A",
       "time": "time-after-hours",
       "symbol": "ZUMZ",
       "name": "Zumiez Inc.",
@@ -398,8 +398,8 @@
       "noOfEsts": "2"
     },
     {
-      "lastYearRptDt": "12/04/2025",
-      "lastYearEPS": "($0.29)",
+      "eps": "($0.29)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "HUCK",
       "name": "Huckleberry.ai, Inc.",
@@ -409,8 +409,8 @@
       "noOfEsts": "N/A"
     },
     {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.17",
+      "eps": "$0.17",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "ICG",
       "name": "Intchains Group Limited",
@@ -420,8 +420,8 @@
       "noOfEsts": "3"
     },
     {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.11",
+      "eps": "$0.11",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "DOYU",
       "name": "DouYu International Holdings Limited",
@@ -431,8 +431,8 @@
       "noOfEsts": "3"
     },
     {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.41",
+      "eps": "$0.41",
+      "surprise": "N/A",
       "time": "time-after-hours",
       "symbol": "LX",
       "name": "LexinFintech Holdings Ltd.",
@@ -442,8 +442,8 @@
       "noOfEsts": "3"
     },
     {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.08",
+      "eps": "$0.08",
+      "surprise": "N/A",
       "time": "time-after-hours",
       "symbol": "TPCS",
       "name": "TechPrecision Corporation",
@@ -453,8 +453,8 @@
       "noOfEsts": "3"
     },
     {
-      "lastYearRptDt": "11/13/2025",
-      "lastYearEPS": "($0.14)",
+      "eps": "($0.14)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "BZAI",
       "name": "Blaize Holdings, Inc.",
@@ -464,8 +464,8 @@
       "noOfEsts": "1"
     },
     {
-      "lastYearRptDt": "12/05/2025",
-      "lastYearEPS": "($0.10)",
+      "eps": "($0.10)",
+      "surprise": "N/A",
       "time": "time-pre-market",
       "symbol": "MNY",
       "name": "MoneyHero Limited",
@@ -475,8 +475,8 @@
       "noOfEsts": "1"
     },
     {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($10.50)",
+      "eps": "($10.50)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "SHPH",
       "name": "Shuttle Pharmaceuticals Holdings, Inc.",
@@ -486,8 +486,8 @@
       "noOfEsts": "3"
     },
     {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.09",
+      "eps": "$0.09",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "PRT",
       "name": "PermRock Royalty Trust",
@@ -497,8 +497,8 @@
       "noOfEsts": "3"
     },
     {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($0.02)",
+      "eps": "($0.02)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "DTSS",
       "name": "Datasea Intelligent Technology Ltd.",
@@ -508,8 +508,8 @@
       "noOfEsts": "3"
     },
     {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.05",
+      "eps": "$0.05",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "MTR",
       "name": "Mesa Royalty Trust",
@@ -519,8 +519,8 @@
       "noOfEsts": "3"
     },
     {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($8.33)",
+      "eps": "($8.33)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "SEGG",
       "name": "Sports Entertainment Gaming Global Corporation ",
@@ -530,8 +530,8 @@
       "noOfEsts": "3"
     },
     {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($4.40)",
+      "eps": "($4.40)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "ITP",
       "name": "IT Tech Packaging, Inc.",
