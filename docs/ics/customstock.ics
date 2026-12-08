@@ -6,9 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Earnings Calendar 财报日历
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:hRUqo6H68jvrfCQ8YnCPX
+UID:e-8TSISS3djSGzfU6bxMV
 SUMMARY:西方石油 盘后发布财报
-DTSTAMP:20261207T042538Z
+DTSTAMP:20261208T082659Z
 DTSTART;VALUE=DATE:20261109
 DESCRIPTION:财务季度：Sep/2026。\n代码：OXY，公司：西方石油，行业: 石油/天然气。\n预计每股收益: $1.43，当前市值:
 	 $56\,359\,555\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=OXY \n在
@@ -22,9 +22,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0m32ZJej26aX_wk9KkHhg
+UID:iI3oKny5sWPoGut5MbVVg
 SUMMARY:火箭实验室 盘后发布财报
-DTSTAMP:20261207T042538Z
+DTSTAMP:20261208T082659Z
 DTSTART;VALUE=DATE:20261109
 DESCRIPTION:财务季度：Sep/2026。\n代码：RKLB，公司：火箭实验室，行业: 太空。\n预计每股收益: ($0.05)，当前市值:
 	 $33\,315\,209\,200。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=RKLB \n
@@ -38,9 +38,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0zSPhzjNzeLbbJLyu2e_-
+UID:Z5yn41rIA33UItq-VWr2h
 SUMMARY:Babcock & Wilcox 盘后发布财报
-DTSTAMP:20261207T042538Z
+DTSTAMP:20261208T082659Z
 DTSTART;VALUE=DATE:20261109
 DESCRIPTION:财务季度：Sep/2026。\n代码：BW，公司：Babcock & Wilcox，行业: 能源。\n预计每股收益: $0.0
 	3，当前市值: $484\,136\,480。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=BW \
@@ -54,9 +54,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:F3Q8oCK789LDouVRvBc4f
+UID:b4jQWtL7bEYNoMSLnfJFw
 SUMMARY:Intuitive Machines 盘前发布财报
-DTSTAMP:20261207T042538Z
+DTSTAMP:20261208T082659Z
 DTSTART;VALUE=DATE:20261112
 DESCRIPTION:财务季度：Sep/2026。\n代码：LUNR，公司：Intuitive Machines，行业: 太空。\n预计每股收益: 
 	($0.12)，当前市值: $2\,788\,295\,170。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?sy
@@ -70,9 +70,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:bn708Qlw2vZ_DnbzmmP1k
+UID:4t3bq-QeUwtvn3ALZx2Vn
 SUMMARY:New Era Energy & Digital 盘前发布财报
-DTSTAMP:20261207T042538Z
+DTSTAMP:20261208T082659Z
 DTSTART;VALUE=DATE:20261112
 DESCRIPTION:财务季度：Sep/2026。\n代码：NUAI，公司：New Era Energy & Digital，行业: 数据中心/氦气
 	/石油/天然气。\n预计每股收益: ($0.13)，当前市值: $327\,514\,752。\n ~~~~~~~~~~~~ \n在股票 app 打
@@ -86,9 +86,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:_F_JLzG4JIqhpgg6xLbGa
+UID:dyJlrzM1dNQTZCR49oDf6
 SUMMARY:英伟达 盘后发布财报
-DTSTAMP:20261207T042538Z
+DTSTAMP:20261208T082659Z
 DTSTART;VALUE=DATE:20261117
 DESCRIPTION:财务季度：Oct/2026。\n代码：NVDA，公司：英伟达，行业: 半导体。\n预计每股收益: $2.49，当前市值: $3
 	\,762\,974\,100\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=NVDA \
@@ -102,9 +102,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tKotvGpLgFQRCf_JsaTUC
+UID:Ny-nooRfjYNNkaGv5IXo5
 SUMMARY:阿里巴巴 盘前发布财报
-DTSTAMP:20261207T042538Z
+DTSTAMP:20261208T082659Z
 DTSTART;VALUE=DATE:20261119
 DESCRIPTION:财务季度：Sep/2026。\n代码：BABA，公司：阿里巴巴，行业: 电子商务。\n预计每股收益: $1.56，当前市值: 
 	$204\,385\,141\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=BABA \n
@@ -118,9 +118,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:6l4XZwQwN60DO2ORrS9hv
+UID:LiU31WaXm2aNHT13dGwcY
 SUMMARY:拼多多 盘前发布财报
-DTSTAMP:20261207T042538Z
+DTSTAMP:20261208T082659Z
 DTSTART;VALUE=DATE:20261119
 DESCRIPTION:财务季度：Sep/2026。\n代码：PDD，公司：拼多多，行业: 电子商务。\n预计每股收益: $2.61，当前市值: $1
 	10\,242\,054\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=PDD \n在富途
@@ -134,9 +134,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:JnE-ZD6tsQ30G6lhiRq2u
+UID:XQDD1ywkoKEj3cIk8hyvE
 SUMMARY:霸王茶姬 盘前发布财报
-DTSTAMP:20261207T042538Z
+DTSTAMP:20261208T082659Z
 DTSTART;VALUE=DATE:20261130
 DESCRIPTION:财务季度：Sep/2026。\n代码：CHA，公司：霸王茶姬，行业: 餐饮服务。\n预计每股收益: $0.33，当前市值: $
 	2\,044\,982\,910。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=CHA \n在富途查
@@ -150,9 +150,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sah2D2CgPpXkXY_p-0agF
+UID:sw7ZBgEoKlC4B8Ds05TWF
 SUMMARY:迈威尔科技 发布财报
-DTSTAMP:20261207T042538Z
+DTSTAMP:20261208T082659Z
 DTSTART;VALUE=DATE:20261201
 DESCRIPTION:财务季度：Oct/2026。\n代码：MRVL，公司：迈威尔科技，行业: 半导体。\n预计每股收益: $0.79，当前市值: 
 	$134\,753\,223\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=MRVL \n
@@ -166,9 +166,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:97heTwIQz9udrb-bRVTqz
+UID:9H5UBLCjtpkehFwiPWhnN
 SUMMARY:GitLab 发布财报
-DTSTAMP:20261207T042538Z
+DTSTAMP:20261208T082659Z
 DTSTART;VALUE=DATE:20261201
 DESCRIPTION:财务季度：Oct/2026。\n代码：GTLB，公司：GitLab，行业: 软件。\n预计每股收益: ($0.09)，当前市值
 	: $7\,925\,162\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=GTLB \n
@@ -182,9 +182,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:hcutkmDQLkusrQmKuvBQH
+UID:aIOjErDawGkPbLvr7r4Fy
 SUMMARY:PagerDuty 盘后发布财报
-DTSTAMP:20261207T042538Z
+DTSTAMP:20261208T082659Z
 DTSTART;VALUE=DATE:20261203
 DESCRIPTION:财务季度：Oct/2026。\n代码：PD，公司：PagerDuty，行业: 软件/云计算。\n预计每股收益: $0.19，当
 	前市值: $1\,175\,815\,550。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=PD \
@@ -198,12 +198,12 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:eaZbQ59pkMYccMB5xJN1e
+UID:iNpWjE0NZbJAf1-0ybH1s
 SUMMARY:博通 盘后发布财报
-DTSTAMP:20261207T042538Z
+DTSTAMP:20261208T082659Z
 DTSTART;VALUE=DATE:20261209
 DESCRIPTION:财务季度：Oct/2026。\n代码：AVGO，公司：博通，行业: 半导体/软件。\n预计每股收益: $3.45，当前市值: 
-	$1\,642\,510\,550\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=AVGO
+	$1\,514\,099\,970\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=AVGO
 	 \n在富途查看：https://www.futunn.com/hk/stock/AVGO-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -214,13 +214,29 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:1Q9cYlIQ5yBZo4NzaRigi
+UID:SWKcicQJi9Z_hg53Mc56F
 SUMMARY:美光科技 盘后发布财报
-DTSTAMP:20261207T042538Z
+DTSTAMP:20261208T082659Z
 DTSTART;VALUE=DATE:20261217
 DESCRIPTION:财务季度：Nov/2026。\n代码：MU，公司：美光科技，行业: 半导体。\n预计每股收益: $37.95，当前市值: $8
-	62\,135\,260\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=MU \n在富途查
+	23\,599\,100\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=MU \n在富途查
 	看：https://www.futunn.com/hk/stock/MU-US 
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yjBMMqDmUniBL9A0tYYfU
+SUMMARY:Applied Digital 发布财报
+DTSTAMP:20261208T082659Z
+DTSTART;VALUE=DATE:20270106
+DESCRIPTION:财务季度：Nov/2026。\n代码：APLD，公司：Applied Digital，行业: 数据中心。\n预计每股收益: (
+	$0.44)，当前市值: $4\,381\,589\,500。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?sym
+	bol=APLD \n在富途查看：https://www.futunn.com/hk/stock/APLD-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
