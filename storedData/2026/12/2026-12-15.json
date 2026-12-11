@@ -7,10 +7,10 @@
       "time": "time-not-supplied",
       "symbol": "BHP",
       "name": "BHP Group Limited",
-      "marketCap": "$192,486,670,000",
+      "marketCap": "$190,301,733,000",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "N/A"
+      "noOfEsts": "3"
     },
     {
       "lastYearRptDt": "12/18/2025",
@@ -18,7 +18,7 @@
       "time": "time-after-hours",
       "symbol": "HEI",
       "name": "Heico Corporation",
-      "marketCap": "$49,929,732,000",
+      "marketCap": "$49,460,146,000",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "$1.62",
       "noOfEsts": "6"
@@ -29,7 +29,7 @@
       "time": "time-after-hours",
       "symbol": "HEI.A",
       "name": "Heico Corporation",
-      "marketCap": "$49,929,732,000",
+      "marketCap": "$49,460,146,000",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "",
       "noOfEsts": "3"
@@ -40,7 +40,7 @@
       "time": "time-after-hours",
       "symbol": "NDSN",
       "name": "Nordson Corporation",
-      "marketCap": "$18,493,859,800",
+      "marketCap": "$17,672,851,500",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "$3.46",
       "noOfEsts": "4"
@@ -51,7 +51,7 @@
       "time": "time-after-hours",
       "symbol": "WOR",
       "name": "Worthington Enterprises, Inc.",
-      "marketCap": "$2,816,177,660",
+      "marketCap": "$2,772,336,380",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "$0.70",
       "noOfEsts": "2"
@@ -62,10 +62,43 @@
       "time": "time-not-supplied",
       "symbol": "DRVN",
       "name": "Driven Brands Holdings Inc.",
-      "marketCap": "$1,824,676,740",
+      "marketCap": "$1,766,933,890",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "$0.26",
       "noOfEsts": "2"
+    },
+    {
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "$0.13",
+      "time": "time-not-supplied",
+      "symbol": "GENC",
+      "name": "Gencor Industries Inc.",
+      "marketCap": "$257,389,248",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
+      "noOfEsts": "3"
+    },
+    {
+      "lastYearRptDt": "11/26/2025",
+      "lastYearEPS": "($0.16)",
+      "time": "time-pre-market",
+      "symbol": "EH",
+      "name": "EHang Holdings Limited",
+      "marketCap": "$207,816,288",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
+      "noOfEsts": "N/A"
+    },
+    {
+      "lastYearRptDt": "12/09/2025",
+      "lastYearEPS": "$0.25",
+      "time": "time-not-supplied",
+      "symbol": "ESOA",
+      "name": "Energy Services of America Corporation",
+      "marketCap": "$152,632,096",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "$0.21",
+      "noOfEsts": "1"
     },
     {
       "lastYearRptDt": "12/09/2025",
@@ -73,9 +106,31 @@
       "time": "time-pre-market",
       "symbol": "VNCE",
       "name": "Vince Holding Corp.",
-      "marketCap": "$111,842,632",
+      "marketCap": "$106,794,176",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "$0.36",
+      "noOfEsts": "2"
+    },
+    {
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "($0.06)",
+      "time": "time-not-supplied",
+      "symbol": "HERE",
+      "name": "Here Group Limited",
+      "marketCap": "$85,082,896",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
+      "noOfEsts": "3"
+    },
+    {
+      "lastYearRptDt": "12/16/2025",
+      "lastYearEPS": "($0.20)",
+      "time": "time-pre-market",
+      "symbol": "OGI",
+      "name": "Organigram Global Inc.",
+      "marketCap": "$81,287,752",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "$0.05",
       "noOfEsts": "2"
     },
     {
@@ -84,7 +139,7 @@
       "time": "time-not-supplied",
       "symbol": "ZENA",
       "name": "ZenaTech, Inc.",
-      "marketCap": "$90,541,160",
+      "marketCap": "$78,451,576",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "($0.18)",
       "noOfEsts": "1"
@@ -95,32 +150,10 @@
       "time": "time-not-supplied",
       "symbol": "CSPI",
       "name": "CSP Inc.",
-      "marketCap": "$87,500,000",
+      "marketCap": "$77,872,984",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "3"
-    },
-    {
-      "lastYearRptDt": "12/16/2025",
-      "lastYearEPS": "($0.20)",
-      "time": "time-not-supplied",
-      "symbol": "OGI",
-      "name": "Organigram Global Inc.",
-      "marketCap": "$86,156,280",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "$0.05",
-      "noOfEsts": "2"
-    },
-    {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($0.06)",
-      "time": "time-not-supplied",
-      "symbol": "HERE",
-      "name": "Here Group Limited",
-      "marketCap": "$79,341,104",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "",
-      "noOfEsts": "N/A"
     },
     {
       "lastYearRptDt": "11/11/2025",
@@ -128,9 +161,20 @@
       "time": "time-not-supplied",
       "symbol": "DAVA",
       "name": "Endava plc",
-      "marketCap": "$78,775,024",
+      "marketCap": "$70,625,888",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "$0.03",
+      "noOfEsts": "2"
+    },
+    {
+      "lastYearRptDt": "12/09/2025",
+      "lastYearEPS": "($0.03)",
+      "time": "time-after-hours",
+      "symbol": "GNSS",
+      "name": "Genasys Inc.",
+      "marketCap": "$66,035,912",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "$0",
       "noOfEsts": "2"
     },
     {
@@ -139,21 +183,10 @@
       "time": "time-not-supplied",
       "symbol": "AVXL",
       "name": "Anavex Life Sciences Corp.",
-      "marketCap": "$66,769,536",
+      "marketCap": "$58,741,988",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "($0.11)",
       "noOfEsts": "1"
-    },
-    {
-      "lastYearRptDt": "12/09/2025",
-      "lastYearEPS": "($0.03)",
-      "time": "time-after-hours",
-      "symbol": "GNSS",
-      "name": "Genasys Inc.",
-      "marketCap": "$65,580,492",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "$0",
-      "noOfEsts": "2"
     },
     {
       "lastYearRptDt": "11/04/2025",
@@ -161,7 +194,7 @@
       "time": "time-not-supplied",
       "symbol": "EVTL",
       "name": "Vertical Aerospace Ltd.",
-      "marketCap": "$49,130,136",
+      "marketCap": "$51,053,440",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "($0.29)",
       "noOfEsts": "3"
@@ -172,10 +205,10 @@
       "time": "time-not-supplied",
       "symbol": "YRD",
       "name": "Yiren Digital Ltd.",
-      "marketCap": "$30,314,752",
+      "marketCap": "$27,663,852",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "N/A"
+      "noOfEsts": "3"
     },
     {
       "lastYearRptDt": "12/16/2025",
@@ -183,10 +216,21 @@
       "time": "time-not-supplied",
       "symbol": "NMTC",
       "name": "NeuroOne Medical Technologies Corporation",
-      "marketCap": "$7,673,426",
+      "marketCap": "$6,101,772",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "N/A"
+    },
+    {
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "($99.99)",
+      "time": "time-not-supplied",
+      "symbol": "FRGT",
+      "name": "Freight Technologies, Inc.",
+      "marketCap": "$628,851",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
+      "noOfEsts": "3"
     }
   ]
 }
