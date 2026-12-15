@@ -7,7 +7,7 @@
       "time": "time-not-supplied",
       "symbol": "DJCO",
       "name": "Daily Journal Corp. (S.C.)",
-      "marketCap": "$685,462,210",
+      "marketCap": "$675,444,480",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "N/A"
@@ -18,18 +18,7 @@
       "time": "time-not-supplied",
       "symbol": "IH",
       "name": "iHuman Inc.",
-      "marketCap": "$66,446,720",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "",
-      "noOfEsts": "N/A"
-    },
-    {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "N/A",
-      "time": "time-not-supplied",
-      "symbol": "EZGO",
-      "name": "EZGO Technologies Ltd.",
-      "marketCap": "$26,550,896",
+      "marketCap": "$70,024,624",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "N/A"
@@ -47,11 +36,33 @@
     },
     {
       "lastYearRptDt": "N/A",
+      "lastYearEPS": "N/A",
+      "time": "time-not-supplied",
+      "symbol": "EZGO",
+      "name": "EZGO Technologies Ltd.",
+      "marketCap": "$20,318,692",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
+      "noOfEsts": "N/A"
+    },
+    {
+      "lastYearRptDt": "N/A",
       "lastYearEPS": "($17.64)",
       "time": "time-not-supplied",
       "symbol": "DFSC",
       "name": "DEFSEC Technologies Inc.",
-      "marketCap": "$1,771,311",
+      "marketCap": "$2,632,258",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
+      "noOfEsts": "N/A"
+    },
+    {
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "N/A",
+      "time": "time-not-supplied",
+      "symbol": "CETX",
+      "name": "Cemtrex Inc.",
+      "marketCap": "$1,009,413",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "N/A"
