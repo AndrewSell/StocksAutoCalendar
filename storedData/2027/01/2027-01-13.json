@@ -7,7 +7,7 @@
       "time": "time-not-supplied",
       "symbol": "INFY",
       "name": "Infosys Limited",
-      "marketCap": "$50,623,373,000",
+      "marketCap": "$48,230,121,000",
       "fiscalQuarterEnding": "Dec/2026",
       "epsForecast": "$0.20",
       "noOfEsts": "4"
@@ -18,7 +18,7 @@
       "time": "time-not-supplied",
       "symbol": "HOMB",
       "name": "Home BancShares, Inc.",
-      "marketCap": "$4,989,049,900",
+      "marketCap": "$5,002,963,500",
       "fiscalQuarterEnding": "Dec/2026",
       "epsForecast": "$0.65",
       "noOfEsts": "4"
@@ -29,7 +29,7 @@
       "time": "time-not-supplied",
       "symbol": "UCB",
       "name": "United Community Banks, Inc.",
-      "marketCap": "$3,518,439,680",
+      "marketCap": "$3,525,615,360",
       "fiscalQuarterEnding": "Dec/2026",
       "epsForecast": "$0.82",
       "noOfEsts": "5"
@@ -40,21 +40,10 @@
       "time": "time-not-supplied",
       "symbol": "FUL",
       "name": "H. B. Fuller Company",
-      "marketCap": "$2,440,612,350",
+      "marketCap": "$2,457,837,570",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "$1.38",
       "noOfEsts": "3"
-    },
-    {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "N/A",
-      "time": "time-not-supplied",
-      "symbol": "XHG",
-      "name": "XChange TEC.INC",
-      "marketCap": "$89,693,392",
-      "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "",
-      "noOfEsts": "1"
     },
     {
       "lastYearRptDt": "N/A",
@@ -62,7 +51,7 @@
       "time": "time-not-supplied",
       "symbol": "PLG",
       "name": "Platinum Group Metals Ltd.",
-      "marketCap": "$88,758,968",
+      "marketCap": "$86,641,120",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "",
       "noOfEsts": "1"
@@ -73,9 +62,20 @@
       "time": "time-not-supplied",
       "symbol": "HOVR",
       "name": "New Horizon Aircraft Ltd.",
-      "marketCap": "$84,240,544",
+      "marketCap": "$81,219,968",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "($0.09)",
+      "noOfEsts": "1"
+    },
+    {
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "N/A",
+      "time": "time-not-supplied",
+      "symbol": "XHG",
+      "name": "XChange TEC.INC",
+      "marketCap": "$78,352,848",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
       "noOfEsts": "1"
     },
     {
@@ -84,7 +84,7 @@
       "time": "time-not-supplied",
       "symbol": "LEDS",
       "name": "SemiLEDS Corporation",
-      "marketCap": "$15,500,716",
+      "marketCap": "$15,749,391",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "",
       "noOfEsts": "1"
@@ -95,7 +95,7 @@
       "time": "time-not-supplied",
       "symbol": "NTRP",
       "name": "NextTrip, Inc.",
-      "marketCap": "$13,756,113",
+      "marketCap": "$13,796,956",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "($0.19)",
       "noOfEsts": "1"
@@ -106,7 +106,7 @@
       "time": "time-not-supplied",
       "symbol": "LOOP",
       "name": "Loop Industries, Inc.",
-      "marketCap": "$12,502,382",
+      "marketCap": "$11,600,599",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "($0.03)",
       "noOfEsts": "1"
@@ -117,7 +117,7 @@
       "time": "time-not-supplied",
       "symbol": "JCTC",
       "name": "Jewett-Cameron Trading Company",
-      "marketCap": "$9,433,903",
+      "marketCap": "$9,398,702",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "",
       "noOfEsts": "1"
@@ -128,7 +128,7 @@
       "time": "time-not-supplied",
       "symbol": "BMRA",
       "name": "Biomerica, Inc.",
-      "marketCap": "$5,288,813",
+      "marketCap": "$5,058,865",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "",
       "noOfEsts": "1"
