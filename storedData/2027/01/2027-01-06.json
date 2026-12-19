@@ -7,7 +7,7 @@
       "time": "time-after-hours",
       "symbol": "STZ",
       "name": "Constellation Brands Inc",
-      "marketCap": "$23,335,856,100",
+      "marketCap": "$22,967,003,100",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "$2.74",
       "noOfEsts": "8"
@@ -15,12 +15,12 @@
     {
       "lastYearRptDt": "1/07/2026",
       "lastYearEPS": "$0.96",
-      "time": "time-not-supplied",
+      "time": "time-after-hours",
       "symbol": "JEF",
       "name": "Jefferies Financial Group Inc.",
-      "marketCap": "$9,136,258,000",
+      "marketCap": "$9,193,675,800",
       "fiscalQuarterEnding": "Nov/2026",
-      "epsForecast": "$0.79",
+      "epsForecast": "$0.78",
       "noOfEsts": "2"
     },
     {
@@ -29,7 +29,7 @@
       "time": "time-pre-market",
       "symbol": "MSM",
       "name": "MSC Industrial Direct Company, Inc.",
-      "marketCap": "$6,308,266,500",
+      "marketCap": "$6,428,849,200",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "$1.28",
       "noOfEsts": "3"
@@ -40,7 +40,7 @@
       "time": "time-pre-market",
       "symbol": "CAG",
       "name": "ConAgra Brands, Inc.",
-      "marketCap": "$6,206,349,800",
+      "marketCap": "$6,196,801,500",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "$0.34",
       "noOfEsts": "6"
@@ -51,7 +51,7 @@
       "time": "time-after-hours",
       "symbol": "PSMT",
       "name": "PriceSmart, Inc.",
-      "marketCap": "$5,093,260,300",
+      "marketCap": "$5,138,724,900",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "",
       "noOfEsts": "6"
@@ -62,10 +62,21 @@
       "time": "time-not-supplied",
       "symbol": "ACI",
       "name": "Albertsons Companies, Inc.",
-      "marketCap": "$4,780,101,600",
+      "marketCap": "$4,784,806,400",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "$0.61",
       "noOfEsts": "4"
+    },
+    {
+      "lastYearRptDt": "1/06/2026",
+      "lastYearEPS": "$1.18",
+      "time": "time-after-hours",
+      "symbol": "AIR",
+      "name": "AAR Corp.",
+      "marketCap": "$4,381,169,200",
+      "fiscalQuarterEnding": "Nov/2026",
+      "epsForecast": "$1.39",
+      "noOfEsts": "1"
     },
     {
       "lastYearRptDt": "1/07/2026",
@@ -73,7 +84,7 @@
       "time": "time-after-hours",
       "symbol": "AZZ",
       "name": "AZZ Inc.",
-      "marketCap": "$3,677,509,630",
+      "marketCap": "$3,755,907,330",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "$1.82",
       "noOfEsts": "4"
@@ -84,7 +95,7 @@
       "time": "time-pre-market",
       "symbol": "UNF",
       "name": "Unifirst Corporation",
-      "marketCap": "$3,381,840,900",
+      "marketCap": "$3,558,737,660",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "$2.28",
       "noOfEsts": "1"
@@ -95,7 +106,7 @@
       "time": "time-not-supplied",
       "symbol": "APLD",
       "name": "Applied Digital Corporation",
-      "marketCap": "$3,326,258,430",
+      "marketCap": "$3,501,643,010",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "($0.47)",
       "noOfEsts": "6"
@@ -106,7 +117,7 @@
       "time": "time-pre-market",
       "symbol": "CALM",
       "name": "Cal-Maine Foods, Inc.",
-      "marketCap": "$3,083,367,680",
+      "marketCap": "$2,988,077,820",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "",
       "noOfEsts": "6"
@@ -117,7 +128,7 @@
       "time": "time-not-supplied",
       "symbol": "RGC",
       "name": "Regencell Bioscience Holdings Limited",
-      "marketCap": "$2,171,973,630",
+      "marketCap": "$2,281,068,030",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
       "noOfEsts": "6"
@@ -128,7 +139,7 @@
       "time": "time-after-hours",
       "symbol": "WS",
       "name": "Worthington Steel, Inc.",
-      "marketCap": "$1,641,000,190",
+      "marketCap": "$1,693,241,730",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "$0.99",
       "noOfEsts": "2"
@@ -136,10 +147,10 @@
     {
       "lastYearRptDt": "1/07/2026",
       "lastYearEPS": "$1.02",
-      "time": "time-not-supplied",
+      "time": "time-pre-market",
       "symbol": "APOG",
       "name": "Apogee Enterprises, Inc.",
-      "marketCap": "$894,122,690",
+      "marketCap": "$906,868,990",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "$0.81",
       "noOfEsts": "2"
@@ -150,7 +161,7 @@
       "time": "time-not-supplied",
       "symbol": "RELL",
       "name": "Richardson Electronics, Ltd.",
-      "marketCap": "$243,681,056",
+      "marketCap": "$262,276,976",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "$0.15",
       "noOfEsts": "2"
@@ -161,7 +172,7 @@
       "time": "time-not-supplied",
       "symbol": "KRUS",
       "name": "Kura Sushi USA, Inc.",
-      "marketCap": "$233,838,048",
+      "marketCap": "$241,737,984",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "($0.25)",
       "noOfEsts": "2"
@@ -172,7 +183,7 @@
       "time": "time-not-supplied",
       "symbol": "PCYO",
       "name": "Pure Cycle Corporation",
-      "marketCap": "$213,789,520",
+      "marketCap": "$214,030,816",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "",
       "noOfEsts": "6"
@@ -183,7 +194,7 @@
       "time": "time-not-supplied",
       "symbol": "SAR",
       "name": "Saratoga Investment Corp",
-      "marketCap": "$136,302,432",
+      "marketCap": "$143,615,456",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "$0.50",
       "noOfEsts": "3"
@@ -194,7 +205,7 @@
       "time": "time-not-supplied",
       "symbol": "FC",
       "name": "Franklin Covey Company",
-      "marketCap": "$127,070,632",
+      "marketCap": "$123,556,632",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "$0.14",
       "noOfEsts": "4"
@@ -205,7 +216,7 @@
       "time": "time-not-supplied",
       "symbol": "RGP",
       "name": "Resources Connection, Inc.",
-      "marketCap": "$66,279,488",
+      "marketCap": "$70,790,656",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "($0.23)",
       "noOfEsts": "2"

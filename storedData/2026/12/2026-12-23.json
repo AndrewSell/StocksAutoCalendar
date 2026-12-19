@@ -7,10 +7,10 @@
       "time": "time-not-supplied",
       "symbol": "NWCL",
       "name": "newcleo plc",
-      "marketCap": "$723,544,830",
+      "marketCap": "$619,376,900",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "1"
+      "noOfEsts": "N/A"
     },
     {
       "lastYearRptDt": "N/A",
@@ -21,7 +21,7 @@
       "marketCap": "$287,814,752",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "1"
+      "noOfEsts": "N/A"
     },
     {
       "lastYearRptDt": "N/A",
@@ -29,10 +29,10 @@
       "time": "time-not-supplied",
       "symbol": "CAAS",
       "name": "China Automotive Systems, Inc.",
-      "marketCap": "$130,789,992",
+      "marketCap": "$135,466,448",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "1"
+      "noOfEsts": "N/A"
     },
     {
       "lastYearRptDt": "N/A",
@@ -40,10 +40,10 @@
       "time": "time-not-supplied",
       "symbol": "SJ",
       "name": "Scienjoy Holding Corporation",
-      "marketCap": "$45,014,780",
+      "marketCap": "$45,859,788",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "1"
+      "noOfEsts": "N/A"
     },
     {
       "lastYearRptDt": "N/A",
@@ -51,10 +51,10 @@
       "time": "time-not-supplied",
       "symbol": "AACG",
       "name": "ATA Creativity Global",
-      "marketCap": "$35,033,040",
+      "marketCap": "$32,862,730",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "1"
+      "noOfEsts": "N/A"
     },
     {
       "lastYearRptDt": "N/A",
@@ -62,10 +62,10 @@
       "time": "time-not-supplied",
       "symbol": "BRLS",
       "name": "Borealis Foods Inc.",
-      "marketCap": "$16,533,185",
+      "marketCap": "$14,380,415",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "1"
+      "noOfEsts": "N/A"
     },
     {
       "lastYearRptDt": "N/A",
@@ -73,10 +73,10 @@
       "time": "time-not-supplied",
       "symbol": "OPHI",
       "name": "OptiPhi Computing Ltd.",
-      "marketCap": "$13,998,001",
+      "marketCap": "$12,861,272",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "1"
+      "noOfEsts": "N/A"
     },
     {
       "lastYearRptDt": "N/A",
@@ -84,10 +84,10 @@
       "time": "time-not-supplied",
       "symbol": "ALAR",
       "name": "Alarum Technologies Ltd.",
-      "marketCap": "$8,410,546",
+      "marketCap": "$8,628,060",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "1"
+      "noOfEsts": "N/A"
     },
     {
       "lastYearRptDt": "N/A",
@@ -95,10 +95,10 @@
       "time": "time-not-supplied",
       "symbol": "EDVA",
       "name": "Endovia Health Sciences, Inc.",
-      "marketCap": "$1,518,111",
+      "marketCap": "$1,716,368",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "1"
+      "noOfEsts": "N/A"
     },
     {
       "lastYearRptDt": "11/12/2025",
@@ -106,10 +106,10 @@
       "time": "time-not-supplied",
       "symbol": "BRTX",
       "name": "BioRestorative Therapies, Inc.",
-      "marketCap": "$1,260,970",
+      "marketCap": "$1,284,449",
       "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "($2.60)",
-      "noOfEsts": "1"
+      "epsForecast": "",
+      "noOfEsts": "N/A"
     },
     {
       "lastYearRptDt": "N/A",
@@ -120,7 +120,7 @@
       "marketCap": "",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "1"
+      "noOfEsts": "N/A"
     }
   ]
 }
