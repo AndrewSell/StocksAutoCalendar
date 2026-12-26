@@ -167,6 +167,17 @@
       "noOfEsts": "4"
     },
     {
+      "lastYearRptDt": "1/14/2026",
+      "lastYearEPS": "$0.71",
+      "time": "time-pre-market",
+      "symbol": "UCB",
+      "name": "United Community Banks, Inc.",
+      "marketCap": "$3,645,208,830",
+      "fiscalQuarterEnding": "Dec/2026",
+      "epsForecast": "$0.81",
+      "noOfEsts": "5"
+    },
+    {
       "lastYearRptDt": "1/21/2026",
       "lastYearEPS": "$0.40",
       "time": "time-not-supplied",
