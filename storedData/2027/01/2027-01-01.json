@@ -1,4 +1,82 @@
 {
   "date": "2027-01-01",
-  "data": null
+  "data": [
+    {
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "($0.24)",
+      "time": "time-not-supplied",
+      "symbol": "SIDU",
+      "name": "Sidus Space, Inc.",
+      "marketCap": "$105,274,336",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
+      "noOfEsts": "3"
+    },
+    {
+      "lastYearRptDt": "12/19/2025",
+      "lastYearEPS": "($0.22)",
+      "time": "time-not-supplied",
+      "symbol": "OTLK",
+      "name": "Outlook Therapeutics, Inc.",
+      "marketCap": "$93,074,216",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "($0.08)",
+      "noOfEsts": "3"
+    },
+    {
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "$0.02",
+      "time": "time-not-supplied",
+      "symbol": "PVL",
+      "name": "Permianville Royalty Trust",
+      "marketCap": "$60,720,000",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
+      "noOfEsts": "3"
+    },
+    {
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "$0.02",
+      "time": "time-not-supplied",
+      "symbol": "AAME",
+      "name": "Atlantic American Corporation",
+      "marketCap": "$34,471,316",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
+      "noOfEsts": "3"
+    },
+    {
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "($22.17)",
+      "time": "time-not-supplied",
+      "symbol": "SCLX",
+      "name": "Scilex Holding Company",
+      "marketCap": "$6,369,750",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
+      "noOfEsts": "3"
+    },
+    {
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "N/A",
+      "time": "time-not-supplied",
+      "symbol": "YCBD",
+      "name": "cbdMD, Inc.",
+      "marketCap": "$3,748,323",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
+      "noOfEsts": "3"
+    },
+    {
+      "lastYearRptDt": "N/A",
+      "lastYearEPS": "N/A",
+      "time": "time-not-supplied",
+      "symbol": "SGRX",
+      "name": "SANGRIX INC.",
+      "marketCap": "$733,295",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
+      "noOfEsts": "3"
+    }
+  ]
 }
