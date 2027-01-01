@@ -6,9 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Earnings Calendar 财报日历
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:Q9KuH17i1ZGTG7kfn32N8
+UID:CC2q5mekxb5waPrfMqGCb
 SUMMARY:赛富时 发布财报
-DTSTAMP:20261231T034811Z
+DTSTAMP:20270101T035542Z
 DTSTART;VALUE=DATE:20261202
 DESCRIPTION:财务季度：Oct/2026。\n代码：CRM，公司：赛富时
 	，行业: 云端服务。\n预计每股收益: $2.41，当前市值: $158
@@ -23,9 +23,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rDGO14BdC35uerm5Jdld2
+UID:FX59bZxbNy1w_0wmOZ85v
 SUMMARY:耐克 盘后发布财报
-DTSTAMP:20261231T034811Z
+DTSTAMP:20270101T035542Z
 DTSTART;VALUE=DATE:20261217
 DESCRIPTION:财务季度：Nov/2026。\n代码：NKE，公司：耐克，
 	行业: 服装。\n预计每股收益: $0.36，当前市值: $49\,891\,525
@@ -40,13 +40,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mcpDANezmFl3rnbnHh8pa
+UID:vywMcTH3Oxf5WLRR7nvA_
 SUMMARY:摩根大通 盘前发布财报
-DTSTAMP:20261231T034811Z
+DTSTAMP:20270101T035542Z
 DTSTART;VALUE=DATE:20270114
 DESCRIPTION:财务季度：Dec/2026。\n代码：JPM，公司：摩根大
-	通，行业: 银行。\n预计每股收益: $5.92，当前市值: $826\,3
-	99\,130\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=
+	通，行业: 银行。\n预计每股收益: $5.92，当前市值: $818\,5
+	11\,940\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=
 	JPM \n在富途查看：https://www.futunn.com/hk/stock/JPM-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -57,13 +57,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:I5jEt0DrmhFTwGLTTT3xC
+UID:IyjWaDdsZL1se8oteG-uU
 SUMMARY:联合健康保险 盘前发布财报
-DTSTAMP:20261231T034811Z
+DTSTAMP:20270101T035542Z
 DTSTART;VALUE=DATE:20270115
 DESCRIPTION:财务季度：Dec/2026。\n代码：UNH，公司：联合健
 	康保险，行业: 保健管理。\n预计每股收益: $2.43，当前市
-	值: $317\,057\,597\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stock
+	值: $313\,159\,909\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stock
 	s://?symbol=UNH \n在富途查看：https://www.futunn.com/hk/stock/UNH-US
 	 
 STATUS:CONFIRMED
@@ -75,12 +75,12 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:np93dT0Q9RvvHnLt3M979
+UID:8luKgGhzxUhVqdPEaFJB7
 SUMMARY:3M 发布财报
-DTSTAMP:20261231T034811Z
+DTSTAMP:20270101T035542Z
 DTSTART;VALUE=DATE:20270119
 DESCRIPTION:财务季度：Dec/2026。\n代码：MMM，公司：3M，行业
-	: 综合企业。\n预计每股收益: $2.05，当前市值: $98\,519\,663
+	: 综合企业。\n预计每股收益: $2.05，当前市值: $97\,372\,520
 	\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=MMM \n
 	在富途查看：https://www.futunn.com/hk/stock/MMM-US 
 STATUS:CONFIRMED
@@ -92,13 +92,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pY-WvbJZoEBotkwhRXOnn
+UID:nljuH1tMkgdEqIkAds2-S
 SUMMARY:高盛 发布财报
-DTSTAMP:20261231T034811Z
+DTSTAMP:20270101T035542Z
 DTSTART;VALUE=DATE:20270121
 DESCRIPTION:财务季度：Dec/2026。\n代码：GS，公司：高盛，行
 	业: 银行、金融服务。\n预计每股收益: $15.23，当前市值: 
-	$234\,676\,142\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?
+	$231\,676\,428\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?
 	symbol=GS \n在富途查看：https://www.futunn.com/hk/stock/GS-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -109,13 +109,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:hJk7Qs2CloM49iVMAUpEJ
+UID:yh3jQrfGAJQ-qtO0snkEF
 SUMMARY:旅行者保险 盘前发布财报
-DTSTAMP:20261231T034811Z
+DTSTAMP:20270101T035542Z
 DTSTART;VALUE=DATE:20270121
 DESCRIPTION:财务季度：Dec/2026。\n代码：TRV，公司：旅行者
-	保险，行业: 保险。\n预计每股收益: $9.78，当前市值: $79\
-	,564\,268\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbo
+	保险，行业: 保险。\n预计每股收益: $9.78，当前市值: $78\
+	,994\,522\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbo
 	l=TRV \n在富途查看：https://www.futunn.com/hk/stock/TRV-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -126,13 +126,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:oqQz0F04VFTK0-BskSpRv
+UID:b7kIkIix4PRw7VepNV2qy
 SUMMARY:宝洁 盘前发布财报
-DTSTAMP:20261231T034811Z
+DTSTAMP:20270101T035542Z
 DTSTART;VALUE=DATE:20270122
 DESCRIPTION:财务季度：Dec/2026。\n代码：PG，公司：宝洁，行
-	业: 消费品。\n预计每股收益: $1.81，当前市值: $406\,330\,57
-	3\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=PG \n
+	业: 消费品。\n预计每股收益: $1.81，当前市值: $402\,946\,58
+	9\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=PG \n
 	在富途查看：https://www.futunn.com/hk/stock/PG-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -143,12 +143,12 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:UkOajFezsX7cBSQ-z9HzP
+UID:bOzhGWiie_OIS3gc2x3W3
 SUMMARY:强生 盘前发布财报
-DTSTAMP:20261231T034811Z
+DTSTAMP:20270101T035542Z
 DTSTART;VALUE=DATE:20270126
 DESCRIPTION:财务季度：Dec/2026。\n代码：JNJ，公司：强生，
-	行业: 制药。\n预计每股收益: $2.41，当前市值: $625\,419\,22
+	行业: 制药。\n预计每股收益: $2.32，当前市值: $620\,917\,56
 	0\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=JNJ \n
 	在富途查看：https://www.futunn.com/hk/stock/JNJ-US 
 STATUS:CONFIRMED
@@ -160,13 +160,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:_TcbbTYprBC7c8rJ9qZbc
+UID:3KPbsB-GL7g6i-FZ_gwSD
 SUMMARY:波音 发布财报
-DTSTAMP:20261231T034811Z
+DTSTAMP:20270101T035542Z
 DTSTART;VALUE=DATE:20270126
 DESCRIPTION:财务季度：Dec/2026。\n代码：BA，公司：波音，行
 	业: 航空制造及国防。\n预计每股收益: ($0.46)，当前市值:
-	 $127\,481\,422\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://
+	 $127\,259\,533\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://
 	?symbol=BA \n在富途查看：https://www.futunn.com/hk/stock/BA-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -177,13 +177,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:A-m-NcjmTBEoDbrlgfmEw
+UID:Q-w4qF0MWGV_MC56hFoxY
 SUMMARY:微软 发布财报
-DTSTAMP:20261231T034811Z
+DTSTAMP:20270101T035542Z
 DTSTART;VALUE=DATE:20270127
 DESCRIPTION:财务季度：Dec/2026。\n代码：MSFT，公司：微软，
-	行业: 软件。\n预计每股收益: $4.86，当前市值: $3\,429\,713\
-	,580\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=MSF
+	行业: 软件。\n预计每股收益: $4.86，当前市值: $3\,432\,164\
+	,360\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=MSF
 	T \n在富途查看：https://www.futunn.com/hk/stock/MSFT-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -194,13 +194,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:o8Gz8Iz3pr9VCFKxsk6LQ
+UID:tqdOUgVFumJvDtIwQcah0
 SUMMARY:IBM 发布财报
-DTSTAMP:20261231T034811Z
+DTSTAMP:20270101T035542Z
 DTSTART;VALUE=DATE:20270127
 DESCRIPTION:财务季度：Dec/2026。\n代码：IBM，公司：IBM，行
 	业: 电子计算机及技术。\n预计每股收益: $4.63，当前市值
-	: $268\,896\,322\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks:/
+	: $269\,917\,045\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks:/
 	/?symbol=IBM \n在富途查看：https://www.futunn.com/hk/stock/IBM-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -211,13 +211,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:AHMW_I1QXzjyDQt0o2ZVC
+UID:LvMcKUqxUEwJQ5iamdfUq
 SUMMARY:英特尔 发布财报
-DTSTAMP:20261231T034811Z
+DTSTAMP:20270101T035542Z
 DTSTART;VALUE=DATE:20270128
 DESCRIPTION:财务季度：Dec/2026。\n代码：INTC，公司：英特尔
-	，行业: 半导体。\n预计每股收益: $0.15，当前市值: $305\,6
-	12\,489\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=
+	，行业: 半导体。\n预计每股收益: $0.15，当前市值: $300\,6
+	69\,534\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=
 	INTC \n在富途查看：https://www.futunn.com/hk/stock/INTC-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -228,13 +228,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nhMtQMSl5yYA7QxfMwywZ
+UID:HzFz4bz3vrCMqw2wVVWaD
 SUMMARY:雪佛龙 发布财报
-DTSTAMP:20261231T034811Z
+DTSTAMP:20270101T035542Z
 DTSTART;VALUE=DATE:20270129
 DESCRIPTION:财务季度：Dec/2026。\n代码：CVX，公司：雪佛龙
-	，行业: 石油与天然气。\n预计每股收益: $5.42，当前市值
-	: $422\,821\,167\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks:/
+	，行业: 石油与天然气。\n预计每股收益: $5.41，当前市值
+	: $418\,870\,657\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks:/
 	/?symbol=CVX \n在富途查看：https://www.futunn.com/hk/stock/CVX-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -245,13 +245,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:LeLJSZtyxe2dTpXAzsEHi
+UID:B6RNukwyIJwMVwR-IUsLK
 SUMMARY:威瑞森 发布财报
-DTSTAMP:20261231T034811Z
+DTSTAMP:20270101T035542Z
 DTSTART;VALUE=DATE:20270129
 DESCRIPTION:财务季度：Dec/2026。\n代码：VZ，公司：威瑞森，
-	行业: 电信。\n预计每股收益: $1.16，当前市值: $213\,239\,57
-	9\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=VZ \n
+	行业: 电信。\n预计每股收益: $1.16，当前市值: $212\,327\,77
+	6\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=VZ \n
 	在富途查看：https://www.futunn.com/hk/stock/VZ-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -262,13 +262,13 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:eTr7Fekcf3UskAFqfLFbz
+UID:zp_SZi0EolTOTESxEtgZe
 SUMMARY:美国运通 盘前发布财报
-DTSTAMP:20261231T034811Z
+DTSTAMP:20270101T035542Z
 DTSTART;VALUE=DATE:20270129
 DESCRIPTION:财务季度：Dec/2026。\n代码：AXP，公司：美国运
 	通，行业: 金融服务。\n预计每股收益: $4.30，当前市值: $
-	205\,095\,043\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?s
+	202\,151\,313\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?s
 	ymbol=AXP \n在富途查看：https://www.futunn.com/hk/stock/AXP-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
