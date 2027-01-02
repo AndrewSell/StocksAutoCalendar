@@ -10,7 +10,7 @@
       "marketCap": "$2,050,740,580,000",
       "fiscalQuarterEnding": "Dec/2026",
       "epsForecast": "$0.30",
-      "noOfEsts": "8"
+      "noOfEsts": "3"
     },
     {
       "lastYearRptDt": "1/20/2026",
@@ -86,8 +86,8 @@
       "name": "M&T Bank Corporation",
       "marketCap": "$27,117,713,400",
       "fiscalQuarterEnding": "Dec/2026",
-      "epsForecast": "$5",
-      "noOfEsts": "8"
+      "epsForecast": "$5.02",
+      "noOfEsts": "7"
     },
     {
       "lastYearRptDt": "1/20/2026",
@@ -103,7 +103,7 @@
     {
       "lastYearRptDt": "1/20/2026",
       "lastYearEPS": "$3.15",
-      "time": "time-not-supplied",
+      "time": "time-after-hours",
       "symbol": "WTFC",
       "name": "Wintrust Financial Corporation",
       "marketCap": "$8,720,324,600",
@@ -136,7 +136,7 @@
     {
       "lastYearRptDt": "1/20/2026",
       "lastYearEPS": "$1.53",
-      "time": "time-not-supplied",
+      "time": "time-after-hours",
       "symbol": "OZK",
       "name": "Bank OZK",
       "marketCap": "$4,906,714,100",
@@ -211,17 +211,6 @@
       "noOfEsts": "1"
     },
     {
-      "lastYearRptDt": "1/20/2026",
-      "lastYearEPS": "$0.93",
-      "time": "time-not-supplied",
-      "symbol": "PEBO",
-      "name": "Peoples Bancorp Inc.",
-      "marketCap": "$1,145,313,540",
-      "fiscalQuarterEnding": "Dec/2026",
-      "epsForecast": "$0.94",
-      "noOfEsts": "5"
-    },
-    {
       "lastYearRptDt": "N/A",
       "lastYearEPS": "$2.77",
       "time": "time-not-supplied",
@@ -230,7 +219,7 @@
       "marketCap": "$982,712,380",
       "fiscalQuarterEnding": "Dec/2026",
       "epsForecast": "",
-      "noOfEsts": "8"
+      "noOfEsts": "3"
     },
     {
       "lastYearRptDt": "N/A",
@@ -241,7 +230,7 @@
       "marketCap": "$963,377,790",
       "fiscalQuarterEnding": "Dec/2026",
       "epsForecast": "",
-      "noOfEsts": "8"
+      "noOfEsts": "11"
     },
     {
       "lastYearRptDt": "1/20/2026",
@@ -307,7 +296,7 @@
       "marketCap": "$147,059,104",
       "fiscalQuarterEnding": "Sep/2026",
       "epsForecast": "",
-      "noOfEsts": "8"
+      "noOfEsts": "3"
     },
     {
       "lastYearRptDt": "N/A",
@@ -318,7 +307,7 @@
       "marketCap": "$80,529,128",
       "fiscalQuarterEnding": "Dec/2026",
       "epsForecast": "",
-      "noOfEsts": "8"
+      "noOfEsts": "3"
     },
     {
       "lastYearRptDt": "N/A",
@@ -329,7 +318,7 @@
       "marketCap": "$7,985,861",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "",
-      "noOfEsts": "8"
+      "noOfEsts": "11"
     },
     {
       "lastYearRptDt": "N/A",
@@ -340,7 +329,7 @@
       "marketCap": "$6,590,728",
       "fiscalQuarterEnding": "Nov/2026",
       "epsForecast": "",
-      "noOfEsts": "8"
+      "noOfEsts": "11"
     },
     {
       "lastYearRptDt": "N/A",
@@ -351,7 +340,7 @@
       "marketCap": "$1,380,139",
       "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "",
-      "noOfEsts": "8"
+      "noOfEsts": "11"
     }
   ]
 }
